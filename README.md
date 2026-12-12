@@ -47,9 +47,9 @@ The water-level information is displayed on the **Wokwi Serial Monitor** using U
 | Potentiometer VCC | 3.3V | Power supply |
 | Potentiometer GND | GND | Ground |
 | USART2 TX | PA2 | Serial data transmission |
-| USART2 RX | PA15 | Serial data reception |
+| USART2 RX | PA15 | Serial data reception |\
+<img width="1042" height="605" alt="WhatsApp Image 2026-12-12 at 8 41 37 AM" src="https://github.com/user-attachments/assets/755b2850-e34c-4802-a864-7de661df0228" />
 
----
 
 ## Block Diagram
 
